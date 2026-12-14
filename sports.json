@@ -1,0 +1,497 @@
+{
+ "updated": "2026-12-14",
+ "matches": [
+  {
+   "ko": "2026-12-14T19:00:00Z",
+   "title": "World Darts Championship",
+   "comp": "DARTS",
+   "tv": "Sky Sports",
+   "is": "Viaplay",
+   "note": "Evening session · Round 1",
+   "ch": "Sky Sports Darts"
+  },
+  {
+   "ko": "2026-12-14T20:00:00Z",
+   "home": "Hull",
+   "away": "Tottenham",
+   "tv": "Sky Sports",
+   "is": "Sýn Sport",
+   "comp": "PL",
+   "ch": "Sky Sports Main Event"
+  },
+  {
+   "ko": "2026-12-15T12:30:00Z",
+   "title": "World Darts Championship",
+   "comp": "DARTS",
+   "tv": "Sky Sports",
+   "is": "Viaplay",
+   "note": "Afternoon session · Round 1",
+   "ch": "Sky Sports Darts"
+  },
+  {
+   "ko": "2026-12-15T19:00:00Z",
+   "title": "World Darts Championship",
+   "comp": "DARTS",
+   "tv": "Sky Sports",
+   "is": "Viaplay",
+   "note": "Evening session · Round 1",
+   "ch": "Sky Sports Darts"
+  },
+  {
+   "ko": "2026-12-16T12:30:00Z",
+   "title": "World Darts Championship",
+   "comp": "DARTS",
+   "tv": "Sky Sports",
+   "is": "Viaplay",
+   "note": "Afternoon session · Round 1",
+   "ch": "Sky Sports Darts"
+  },
+  {
+   "ko": "2026-12-16T19:00:00Z",
+   "title": "World Darts Championship",
+   "comp": "DARTS",
+   "tv": "Sky Sports",
+   "is": "Viaplay",
+   "note": "Evening session · Round 1",
+   "ch": "Sky Sports Darts"
+  },
+  {
+   "ko": "2026-12-17T12:30:00Z",
+   "title": "World Darts Championship",
+   "comp": "DARTS",
+   "tv": "Sky Sports",
+   "is": "Viaplay",
+   "note": "Afternoon session · Round 1",
+   "ch": "Sky Sports Darts"
+  },
+  {
+   "ko": "2026-12-17T19:00:00Z",
+   "title": "World Darts Championship",
+   "comp": "DARTS",
+   "tv": "Sky Sports",
+   "is": "Viaplay",
+   "note": "Evening session · Round 1",
+   "ch": "Sky Sports Darts"
+  },
+  {
+   "ko": "2026-12-18T12:30:00Z",
+   "title": "World Darts Championship",
+   "comp": "DARTS",
+   "tv": "Sky Sports",
+   "is": "Viaplay",
+   "note": "Afternoon session",
+   "ch": "Sky Sports Darts"
+  },
+  {
+   "ko": "2026-12-18T19:00:00Z",
+   "title": "World Darts Championship",
+   "comp": "DARTS",
+   "tv": "Sky Sports",
+   "is": "Viaplay",
+   "note": "Evening session",
+   "ch": "Sky Sports Darts"
+  },
+  {
+   "ko": "2026-12-19T12:30:00Z",
+   "home": "Brentford",
+   "away": "Newcastle",
+   "tv": "TNT Sports",
+   "is": "Sýn Sport",
+   "comp": "PL",
+   "ch": "TNT Sports 1"
+  },
+  {
+   "ko": "2026-12-19T12:30:00Z",
+   "title": "World Darts Championship",
+   "comp": "DARTS",
+   "tv": "Sky Sports",
+   "is": "Viaplay",
+   "note": "Afternoon session",
+   "ch": "Sky Sports Darts"
+  },
+  {
+   "ko": "2026-12-19T15:00:00Z",
+   "home": "Bournemouth",
+   "away": "Coventry",
+   "tv": "",
+   "is": "Sýn Sport 4",
+   "comp": "PL"
+  },
+  {
+   "ko": "2026-12-19T15:00:00Z",
+   "home": "Leeds",
+   "away": "Fulham",
+   "tv": "",
+   "is": "Sýn Sport 3",
+   "comp": "PL"
+  },
+  {
+   "ko": "2026-12-19T15:00:00Z",
+   "home": "Man City",
+   "away": "Hull",
+   "tv": "",
+   "is": "Sýn Sport 2",
+   "comp": "PL"
+  },
+  {
+   "ko": "2026-12-19T17:30:00Z",
+   "home": "Liverpool",
+   "away": "Tottenham",
+   "tv": "Sky Sports",
+   "is": "Sýn Sport",
+   "comp": "PL",
+   "ch": "Sky Sports Main Event"
+  },
+  {
+   "ko": "2026-12-19T19:00:00Z",
+   "title": "World Darts Championship",
+   "comp": "DARTS",
+   "tv": "Sky Sports",
+   "is": "Viaplay",
+   "note": "Evening session",
+   "ch": "Sky Sports Darts"
+  },
+  {
+   "ko": "2026-12-20T12:30:00Z",
+   "title": "World Darts Championship",
+   "comp": "DARTS",
+   "tv": "Sky Sports",
+   "is": "Viaplay",
+   "note": "Afternoon session",
+   "ch": "Sky Sports Darts"
+  },
+  {
+   "ko": "2026-12-20T14:00:00Z",
+   "home": "Nottm Forest",
+   "away": "Everton",
+   "tv": "Sky Sports",
+   "is": "Sýn Sport 2",
+   "comp": "PL",
+   "ch": "Sky Sports Premier League"
+  },
+  {
+   "ko": "2026-12-20T14:00:00Z",
+   "home": "Brighton",
+   "away": "Ipswich",
+   "tv": "Sky Sports",
+   "is": "Sýn Sport 3",
+   "comp": "PL",
+   "ch": "Sky Sports Main Event"
+  },
+  {
+   "ko": "2026-12-20T14:00:00Z",
+   "home": "Sunderland",
+   "away": "Crystal Palace",
+   "tv": "Sky Sports",
+   "is": "Sýn Sport 4",
+   "comp": "PL",
+   "ch": "Sky Sports+"
+  },
+  {
+   "ko": "2026-12-20T16:30:00Z",
+   "home": "Arsenal",
+   "away": "Man Utd",
+   "tv": "Sky Sports",
+   "is": "Sýn Sport",
+   "comp": "PL",
+   "ch": "Sky Sports Main Event"
+  },
+  {
+   "ko": "2026-12-20T19:00:00Z",
+   "title": "World Darts Championship",
+   "comp": "DARTS",
+   "tv": "Sky Sports",
+   "is": "Viaplay",
+   "note": "Evening session",
+   "ch": "Sky Sports Darts"
+  },
+  {
+   "ko": "2026-12-21T12:30:00Z",
+   "title": "World Darts Championship",
+   "comp": "DARTS",
+   "tv": "Sky Sports",
+   "is": "Viaplay",
+   "note": "Afternoon session · Round 2",
+   "ch": "Sky Sports Darts"
+  },
+  {
+   "ko": "2026-12-21T19:00:00Z",
+   "title": "World Darts Championship",
+   "comp": "DARTS",
+   "tv": "Sky Sports",
+   "is": "Viaplay",
+   "note": "Evening session · Round 2",
+   "ch": "Sky Sports Darts"
+  },
+  {
+   "ko": "2026-12-21T20:00:00Z",
+   "home": "Chelsea",
+   "away": "Aston Villa",
+   "tv": "Sky Sports",
+   "note": "May move to Sat 19 Dec, 20:00 (EFL Cup)",
+   "is": "Sýn Sport",
+   "comp": "PL",
+   "ch": "Sky Sports Main Event"
+  },
+  {
+   "ko": "2026-12-22T12:30:00Z",
+   "title": "World Darts Championship",
+   "comp": "DARTS",
+   "tv": "Sky Sports",
+   "is": "Viaplay",
+   "note": "Afternoon session · Round 2",
+   "ch": "Sky Sports Darts"
+  },
+  {
+   "ko": "2026-12-22T19:00:00Z",
+   "title": "World Darts Championship",
+   "comp": "DARTS",
+   "tv": "Sky Sports",
+   "is": "Viaplay",
+   "note": "Evening session · Round 2",
+   "ch": "Sky Sports Darts"
+  },
+  {
+   "ko": "2026-12-23T12:30:00Z",
+   "title": "World Darts Championship",
+   "comp": "DARTS",
+   "tv": "Sky Sports",
+   "is": "Viaplay",
+   "note": "Afternoon session · Round 2",
+   "ch": "Sky Sports Darts"
+  },
+  {
+   "ko": "2026-12-23T19:00:00Z",
+   "title": "World Darts Championship",
+   "comp": "DARTS",
+   "tv": "Sky Sports",
+   "is": "Viaplay",
+   "note": "Evening session · Round 2",
+   "ch": "Sky Sports Darts"
+  },
+  {
+   "ko": "2026-12-26T12:30:00Z",
+   "home": "Aston Villa",
+   "away": "Leeds",
+   "tv": "TNT Sports",
+   "note": "Boxing Day",
+   "is": "Sýn Sport",
+   "comp": "PL",
+   "ch": "TNT Sports 1"
+  },
+  {
+   "ko": "2026-12-26T15:00:00Z",
+   "home": "Everton",
+   "away": "Sunderland",
+   "tv": "",
+   "note": "Boxing Day",
+   "is": "Sýn Sport",
+   "comp": "PL"
+  },
+  {
+   "ko": "2026-12-26T15:00:00Z",
+   "home": "Fulham",
+   "away": "Brighton",
+   "tv": "",
+   "note": "Boxing Day",
+   "is": "Sýn Sport",
+   "comp": "PL"
+  },
+  {
+   "ko": "2026-12-26T15:00:00Z",
+   "home": "Ipswich",
+   "away": "Brentford",
+   "tv": "",
+   "note": "Boxing Day",
+   "is": "Sýn Sport",
+   "comp": "PL"
+  },
+  {
+   "ko": "2026-12-26T15:00:00Z",
+   "home": "Tottenham",
+   "away": "Bournemouth",
+   "tv": "",
+   "note": "Boxing Day",
+   "is": "Sýn Sport",
+   "comp": "PL"
+  },
+  {
+   "ko": "2026-12-26T17:30:00Z",
+   "home": "Hull",
+   "away": "Liverpool",
+   "tv": "Sky Sports",
+   "note": "Boxing Day",
+   "is": "Sýn Sport",
+   "comp": "PL",
+   "ch": "Sky Sports Main Event"
+  },
+  {
+   "ko": "2026-12-26T20:00:00Z",
+   "home": "Newcastle",
+   "away": "Man City",
+   "tv": "Sky Sports",
+   "note": "Boxing Day",
+   "is": "Sýn Sport",
+   "comp": "PL",
+   "ch": "Sky Sports Main Event"
+  },
+  {
+   "ko": "2026-12-27T12:30:00Z",
+   "title": "World Darts Championship",
+   "comp": "DARTS",
+   "tv": "Sky Sports",
+   "is": "Viaplay",
+   "note": "Afternoon session · Round 3",
+   "ch": "Sky Sports Darts"
+  },
+  {
+   "ko": "2026-12-27T14:00:00Z",
+   "home": "Coventry",
+   "away": "Chelsea",
+   "tv": "Sky Sports",
+   "is": "Sýn Sport",
+   "comp": "PL",
+   "ch": "Sky Sports Main Event"
+  },
+  {
+   "ko": "2026-12-27T16:30:00Z",
+   "home": "Man Utd",
+   "away": "Nottm Forest",
+   "tv": "Sky Sports",
+   "is": "Sýn Sport",
+   "comp": "PL",
+   "ch": "Sky Sports Main Event"
+  },
+  {
+   "ko": "2026-12-27T19:00:00Z",
+   "home": "Crystal Palace",
+   "away": "Arsenal",
+   "tv": "Sky Sports",
+   "is": "Sýn Sport",
+   "comp": "PL",
+   "ch": "Sky Sports Main Event"
+  },
+  {
+   "ko": "2026-12-27T19:00:00Z",
+   "title": "World Darts Championship",
+   "comp": "DARTS",
+   "tv": "Sky Sports",
+   "is": "Viaplay",
+   "note": "Evening session · Round 3",
+   "ch": "Sky Sports Darts"
+  },
+  {
+   "ko": "2026-12-29T19:30:00Z",
+   "home": "Hull",
+   "away": "Leeds",
+   "tv": "Sky Sports",
+   "is": "Sýn Sport",
+   "comp": "PL",
+   "ch": "Sky Sports+"
+  },
+  {
+   "ko": "2026-12-29T19:30:00Z",
+   "home": "Tottenham",
+   "away": "Brighton",
+   "tv": "Sky Sports",
+   "is": "Sýn Sport",
+   "comp": "PL",
+   "ch": "Sky Sports Main Event"
+  },
+  {
+   "ko": "2026-12-29T20:15:00Z",
+   "home": "Everton",
+   "away": "Man City",
+   "tv": "Sky Sports",
+   "is": "Sýn Sport",
+   "comp": "PL",
+   "ch": "Sky Sports Premier League"
+  },
+  {
+   "ko": "2026-12-30T19:30:00Z",
+   "home": "Coventry",
+   "away": "Brentford",
+   "tv": "Sky Sports",
+   "is": "Sýn Sport",
+   "comp": "PL",
+   "ch": "Sky Sports Tennis"
+  },
+  {
+   "ko": "2026-12-30T19:30:00Z",
+   "home": "Crystal Palace",
+   "away": "Bournemouth",
+   "tv": "Sky Sports",
+   "is": "Sýn Sport",
+   "comp": "PL",
+   "ch": "Sky Sports Golf"
+  },
+  {
+   "ko": "2026-12-30T19:30:00Z",
+   "home": "Fulham",
+   "away": "Arsenal",
+   "tv": "Sky Sports",
+   "is": "Sýn Sport",
+   "comp": "PL",
+   "ch": "Sky Sports Main Event"
+  },
+  {
+   "ko": "2026-12-30T19:30:00Z",
+   "home": "Man Utd",
+   "away": "Sunderland",
+   "tv": "Sky Sports",
+   "is": "Sýn Sport",
+   "comp": "PL",
+   "ch": "Sky Sports Premier League"
+  },
+  {
+   "ko": "2026-12-30T19:30:00Z",
+   "home": "Newcastle",
+   "away": "Nottm Forest",
+   "tv": "Sky Sports",
+   "is": "Sýn Sport",
+   "comp": "PL",
+   "ch": "Sky Sports Cricket"
+  },
+  {
+   "ko": "2026-12-30T20:15:00Z",
+   "home": "Aston Villa",
+   "away": "Liverpool",
+   "tv": "Sky Sports",
+   "is": "Sýn Sport",
+   "comp": "PL",
+   "ch": "Sky Sports Football"
+  },
+  {
+   "ko": "2026-12-30T20:15:00Z",
+   "home": "Ipswich",
+   "away": "Chelsea",
+   "tv": "Sky Sports",
+   "is": "Sýn Sport",
+   "comp": "PL",
+   "ch": "Sky Sports+"
+  }
+ ],
+ "kr": [
+  {
+   "ko": "2026-12-16T19:05:00Z",
+   "home": "Stjarnan",
+   "away": "KR",
+   "comp": "Bónus deild kvenna",
+   "sport": "Basketball",
+   "ch": "Sýn Sport Ísland"
+  },
+  {
+   "ko": "2026-12-17T19:05:00Z",
+   "home": "Stjarnan",
+   "away": "KR",
+   "comp": "Bónus deild karla",
+   "sport": "Basketball",
+   "ch": "Sýn Sport Ísland 2"
+  }
+ ],
+ "later": [
+  "FA Cup third round: 8–11 January (Chelsea v Man Utd, Sun 10 Jan 16:30)",
+  "Champions League matchday 7: 19–20 January",
+  "Champions League matchday 8: 27 January"
+ ]
+}
