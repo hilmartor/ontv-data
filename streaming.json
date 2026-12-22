@@ -1,202 +1,6 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-22",
  "items": [
-  {
-   "date": "2026-12-09",
-   "service": "Apple TV",
-   "type": "series",
-   "title": "Bad Monkey",
-   "note": "Season 2, new episode (weekly on Wednesdays)"
-  },
-  {
-   "date": "2026-12-09",
-   "service": "Apple TV",
-   "type": "series",
-   "title": "Stick",
-   "note": "Season 2 finale"
-  },
-  {
-   "date": "2026-12-10",
-   "service": "Netflix",
-   "type": "series",
-   "title": "The Murder of JonBenét Ramsey",
-   "note": "New limited drama series"
-  },
-  {
-   "date": "2026-12-10",
-   "service": "Netflix",
-   "type": "movie",
-   "title": "Longlegs",
-   "note": "Horror thriller, new to Netflix"
-  },
-  {
-   "date": "2026-12-10",
-   "service": "Netflix",
-   "type": "series",
-   "title": "Yolanthe",
-   "note": "Season 2"
-  },
-  {
-   "date": "2026-12-10",
-   "service": "Paramount+",
-   "type": "doc",
-   "title": "Who the Hell Is Hamish?",
-   "note": "True-crime docuseries about a con artist"
-  },
-  {
-   "date": "2026-12-10",
-   "service": "Paramount+",
-   "type": "series",
-   "title": "Ghosts",
-   "note": "Season 6 Christmas special"
-  },
-  {
-   "date": "2026-12-10",
-   "service": "Peacock",
-   "type": "movie",
-   "title": "How to Train Your Dragon (2025)",
-   "note": "Live-action remake, streaming debut"
-  },
-  {
-   "date": "2026-12-11",
-   "service": "Netflix",
-   "type": "movie",
-   "title": "Bad Day",
-   "note": "Cameron Diaz comedy, Netflix original"
-  },
-  {
-   "date": "2026-12-11",
-   "service": "Netflix",
-   "type": "movie",
-   "title": "In Waves",
-   "note": "Netflix original film"
-  },
-  {
-   "date": "2026-12-11",
-   "service": "Netflix",
-   "type": "doc",
-   "title": "Jean-Michel Basquiat",
-   "note": "Netflix original"
-  },
-  {
-   "date": "2026-12-11",
-   "service": "Netflix",
-   "type": "series",
-   "title": "Tantara",
-   "note": "New Korean series, Season 1 Part 1 (Song Hye-kyo, Gong Yoo)"
-  },
-  {
-   "date": "2026-12-11",
-   "service": "Netflix",
-   "type": "series",
-   "title": "Mega-Verse",
-   "note": "Season 1"
-  },
-  {
-   "date": "2026-12-11",
-   "service": "Apple TV",
-   "type": "doc",
-   "title": "Timberlake",
-   "note": "New 4-part docuseries, episodes 1–2"
-  },
-  {
-   "date": "2026-12-11",
-   "service": "Disney+",
-   "type": "series",
-   "title": "Percy Jackson and the Olympians",
-   "note": "Season 3 finale (two episodes)"
-  },
-  {
-   "date": "2026-12-11",
-   "service": "Disney+",
-   "type": "movie",
-   "title": "My Friends Tigger & Pooh: Super Sleuth Christmas Movie",
-   "note": "Kids"
-  },
-  {
-   "date": "2026-12-11",
-   "service": "HBO Max",
-   "type": "doc",
-   "title": "Living Frank Lloyd Wright",
-   "note": "Season 1"
-  },
-  {
-   "date": "2026-12-11",
-   "service": "Paramount+",
-   "type": "series",
-   "title": "Garfield",
-   "note": "New animated series, 17 episodes at once"
-  },
-  {
-   "date": "2026-12-12",
-   "service": "Netflix",
-   "type": "doc",
-   "title": "Phoenix Jones: The Rise and Fall of a Real Life Superhero",
-   "note": "Netflix documentary"
-  },
-  {
-   "date": "2026-12-12",
-   "service": "Netflix",
-   "type": "series",
-   "title": "Eastbound & Down",
-   "note": "Seasons 1–4, new to Netflix"
-  },
-  {
-   "date": "2026-12-12",
-   "service": "Peacock",
-   "type": "movie",
-   "title": "Ariana Grande: eternal sunshine",
-   "note": "Concert film"
-  },
-  {
-   "date": "2026-12-14",
-   "service": "Netflix",
-   "type": "movie",
-   "title": "Girls Like Girls",
-   "note": "Coming-of-age drama"
-  },
-  {
-   "date": "2026-12-14",
-   "service": "Netflix",
-   "type": "series",
-   "title": "CoComelon Lane",
-   "note": "Season 8 (kids)"
-  },
-  {
-   "date": "2026-12-14",
-   "service": "Prime Video",
-   "type": "movie",
-   "title": "The Strangers – Chapter 3",
-   "note": "Horror, streaming debut"
-  },
-  {
-   "date": "2026-12-14",
-   "service": "HBO Max",
-   "type": "series",
-   "title": "C.B. Strike: The Running Grave",
-   "note": "Final three episodes"
-  },
-  {
-   "date": "2026-12-14",
-   "service": "Peacock",
-   "type": "movie",
-   "title": "Monkey Man",
-   "note": "Dev Patel action thriller"
-  },
-  {
-   "date": "2026-12-14",
-   "service": "Peacock",
-   "type": "doc",
-   "title": "Here Come the Irish",
-   "note": "Season 3 premiere, Notre Dame football docuseries"
-  },
-  {
-   "date": "2026-12-14",
-   "service": "Peacock",
-   "type": "doc",
-   "title": "Raoul Wallenberg: Missing Inaction",
-   "note": "Documentary"
-  },
   {
    "date": "2026-12-15",
    "service": "Netflix",
@@ -231,6 +35,27 @@
    "type": "doc",
    "title": "Dangerous Game: The Legacy Murders",
    "note": "True crime"
+  },
+  {
+   "date": "2026-12-15",
+   "service": "Hulu",
+   "type": "series",
+   "title": "Only Murders in the Building",
+   "note": "Season 6 (set in London), new episodes"
+  },
+  {
+   "date": "2026-12-15",
+   "service": "Netflix",
+   "type": "movie",
+   "title": "The Champs",
+   "note": "Netflix original film"
+  },
+  {
+   "date": "2026-12-15",
+   "service": "Netflix",
+   "type": "series",
+   "title": "Sunshine Girls",
+   "note": "New series, Season 1"
   },
   {
    "date": "2026-12-16",
@@ -275,6 +100,34 @@
    "note": "All episodes (kids)"
   },
   {
+   "date": "2026-12-16",
+   "service": "HBO Max",
+   "type": "series",
+   "title": "Luther",
+   "note": "Seasons 1–5, Idris Elba crime drama, new to HBO Max"
+  },
+  {
+   "date": "2026-12-16",
+   "service": "Netflix",
+   "type": "movie",
+   "title": "Another Disaster Holiday",
+   "note": "Netflix original holiday comedy"
+  },
+  {
+   "date": "2026-12-16",
+   "service": "Apple TV",
+   "type": "series",
+   "title": "Stick",
+   "note": "Season 2, new episode"
+  },
+  {
+   "date": "2026-12-16",
+   "service": "Netflix",
+   "type": "movie",
+   "title": "Give Me Some Sugah",
+   "note": "Netflix original film"
+  },
+  {
    "date": "2026-12-17",
    "service": "Netflix",
    "type": "series",
@@ -308,6 +161,13 @@
    "type": "doc",
    "title": "Jesus: His Life",
    "note": "Docuseries, Season 1"
+  },
+  {
+   "date": "2026-12-17",
+   "service": "Netflix",
+   "type": "series",
+   "title": "Hide and See!",
+   "note": "New limited series"
   },
   {
    "date": "2026-12-18",
@@ -387,6 +247,41 @@
    "note": "Streaming debut"
   },
   {
+   "date": "2026-12-18",
+   "service": "Netflix",
+   "type": "series",
+   "title": "Tantara",
+   "note": "Season 1 Part 2"
+  },
+  {
+   "date": "2026-12-18",
+   "service": "Netflix",
+   "type": "movie",
+   "title": "Crappy Birthday To You",
+   "note": "Netflix original film"
+  },
+  {
+   "date": "2026-12-18",
+   "service": "Netflix",
+   "type": "doc",
+   "title": "Beyond Society",
+   "note": "New docuseries"
+  },
+  {
+   "date": "2026-12-18",
+   "service": "Netflix",
+   "type": "doc",
+   "title": "Love, Scam aur Dhoka: The Sukesh Chandrashekhar Story",
+   "note": "True-crime documentary"
+  },
+  {
+   "date": "2026-12-18",
+   "service": "Netflix",
+   "type": "movie",
+   "title": "Evangelion: Rebuild Collection",
+   "note": "All four Rebuild of Evangelion films"
+  },
+  {
    "date": "2026-12-19",
    "service": "Disney+",
    "type": "series",
@@ -436,11 +331,60 @@
    "note": "New to Peacock"
   },
   {
+   "date": "2026-12-21",
+   "service": "Netflix",
+   "type": "series",
+   "title": "SAS: Rogue Heroes",
+   "note": "BBC WWII drama, new to Netflix"
+  },
+  {
    "date": "2026-12-22",
    "service": "HBO Max",
    "type": "movie",
    "title": "Onslaught",
    "note": "A24"
+  },
+  {
+   "date": "2026-12-22",
+   "service": "Netflix",
+   "type": "doc",
+   "title": "March of the Jaguars",
+   "note": "Nature docuseries"
+  },
+  {
+   "date": "2026-12-22",
+   "service": "Hulu",
+   "type": "series",
+   "title": "Only Murders in the Building",
+   "note": "Season 6, new episode"
+  },
+  {
+   "date": "2026-12-22",
+   "service": "Peacock",
+   "type": "movie",
+   "title": "Sing 2",
+   "note": "Animated musical sequel"
+  },
+  {
+   "date": "2026-12-22",
+   "service": "Netflix",
+   "type": "series",
+   "title": "Amandaland",
+   "note": "BBC comedy, Season 1"
+  },
+  {
+   "date": "2026-12-22",
+   "service": "Netflix",
+   "type": "movie",
+   "title": "One Last Shot",
+   "note": "New film"
+  },
+  {
+   "date": "2026-12-22",
+   "service": "Paramount+",
+   "type": "movie",
+   "title": "The Catcher Was a Spy",
+   "note": "Paul Rudd WWII spy drama, new to Paramount+"
   },
   {
    "date": "2026-12-23",
@@ -460,14 +404,21 @@
    "date": "2026-12-23",
    "service": "Apple TV",
    "type": "series",
-   "title": "Nocturne",
-   "note": "Season 1 finale"
+   "title": "Bad Monkey",
+   "note": "Season 2, new episode"
+  },
+  {
+   "date": "2026-12-23",
+   "service": "Netflix",
+   "type": "movie",
+   "title": "Revenge",
+   "note": "Netflix original film"
   },
   {
    "date": "2026-12-23",
    "service": "Apple TV",
    "type": "series",
-   "title": "Bad Monkey",
+   "title": "Stick",
    "note": "Season 2, new episode"
   },
   {
@@ -476,6 +427,41 @@
    "type": "series",
    "title": "Emily in Paris",
    "note": "Season 6, the final season"
+  },
+  {
+   "date": "2026-12-24",
+   "service": "Peacock",
+   "type": "movie",
+   "title": "Downton Abbey: A New Era",
+   "note": "Period drama sequel"
+  },
+  {
+   "date": "2026-12-24",
+   "service": "Netflix",
+   "type": "doc",
+   "title": "Emily in Paris: A Series Retrospective",
+   "note": "Look back at the series alongside the final season"
+  },
+  {
+   "date": "2026-12-24",
+   "service": "Hulu",
+   "type": "doc",
+   "title": "The Clash of Nations: Joe Louis vs. Max Schmeling",
+   "note": "Boxing history documentary"
+  },
+  {
+   "date": "2026-12-24",
+   "service": "Netflix",
+   "type": "movie",
+   "title": "Adhure Hum Adhure Tum",
+   "note": "Netflix original Indian film"
+  },
+  {
+   "date": "2026-12-25",
+   "service": "Apple TV",
+   "type": "series",
+   "title": "Nocturne",
+   "note": "Season 1 finale"
   },
   {
    "date": "2026-12-25",
@@ -497,6 +483,300 @@
    "type": "movie",
    "title": "Space Cadet",
    "note": "Streaming debut"
+  },
+  {
+   "date": "2026-12-25",
+   "service": "Netflix",
+   "type": "series",
+   "title": "Tantara",
+   "note": "Season 1 Part 3"
+  },
+  {
+   "date": "2026-12-25",
+   "service": "Netflix",
+   "type": "movie",
+   "title": "Mission: Cross 2",
+   "note": "Korean action-comedy sequel"
+  },
+  {
+   "date": "2026-12-25",
+   "service": "Netflix",
+   "type": "movie",
+   "title": "Hard Truths",
+   "note": "Mike Leigh drama, new to Netflix"
+  },
+  {
+   "date": "2026-12-25",
+   "service": "Peacock",
+   "type": "movie",
+   "title": "Spa Weekend",
+   "note": "New comedy film"
+  },
+  {
+   "date": "2026-12-26",
+   "service": "Netflix",
+   "type": "doc",
+   "title": "The Trust",
+   "note": "Netflix original documentary"
+  },
+  {
+   "date": "2026-12-26",
+   "service": "Hulu",
+   "type": "movie",
+   "title": "Forbidden Fruits",
+   "note": "Streaming debut"
+  },
+  {
+   "date": "2026-12-27",
+   "service": "Hulu",
+   "type": "movie",
+   "title": "The Rivals of Amziah King",
+   "note": "Matthew McConaughey drama, new to Hulu"
+  },
+  {
+   "date": "2026-12-27",
+   "service": "Hulu",
+   "type": "movie",
+   "title": "The Woman in the Yard",
+   "note": "Blumhouse horror, new to Hulu"
+  },
+  {
+   "date": "2026-12-28",
+   "service": "Netflix",
+   "type": "doc",
+   "title": "Dolphins: My Close Encounter",
+   "note": "Nature documentary"
+  },
+  {
+   "date": "2026-12-28",
+   "service": "Prime Video",
+   "type": "movie",
+   "title": "Mortal Kombat II",
+   "note": "Video-game action sequel, streaming debut"
+  },
+  {
+   "date": "2026-12-28",
+   "service": "Peacock",
+   "type": "movie",
+   "title": "Jurassic World Rebirth",
+   "note": "Scarlett Johansson dino sequel, new to Peacock"
+  },
+  {
+   "date": "2026-12-28",
+   "service": "Prime Video",
+   "type": "doc",
+   "title": "One Night in Idaho: Catching a Killer",
+   "note": "True-crime documentary"
+  },
+  {
+   "date": "2026-12-29",
+   "service": "Netflix",
+   "type": "movie",
+   "title": "Spider-Man: Brand New Day",
+   "note": "Tom Holland's fourth solo Spider-Man, via Sony deal"
+  },
+  {
+   "date": "2026-12-29",
+   "service": "Netflix",
+   "type": "doc",
+   "title": "High Korea: Under the Influence",
+   "note": "Netflix docuseries"
+  },
+  {
+   "date": "2026-12-29",
+   "service": "Hulu",
+   "type": "series",
+   "title": "Only Murders in the Building",
+   "note": "Season 6, new episode"
+  },
+  {
+   "date": "2026-12-29",
+   "service": "Netflix",
+   "type": "movie",
+   "title": "Foxcatcher",
+   "note": "Steve Carell drama, new to Netflix"
+  },
+  {
+   "date": "2026-12-29",
+   "service": "Paramount+",
+   "type": "series",
+   "title": "Beyond the Gates",
+   "note": "Season 3"
+  },
+  {
+   "date": "2026-12-30",
+   "service": "Apple TV",
+   "type": "series",
+   "title": "Stick",
+   "note": "Season 2 finale"
+  },
+  {
+   "date": "2026-12-30",
+   "service": "Netflix",
+   "type": "series",
+   "title": "The Later Daters",
+   "note": "Season 2"
+  },
+  {
+   "date": "2026-12-30",
+   "service": "Peacock",
+   "type": "series",
+   "title": "The Real Housewives of New York City",
+   "note": "Season 16 finale"
+  },
+  {
+   "date": "2026-12-30",
+   "service": "Netflix",
+   "type": "movie",
+   "title": "Book Club: The Next Chapter",
+   "note": "Diane Keaton/Jane Fonda comedy sequel, new to Netflix"
+  },
+  {
+   "date": "2026-12-31",
+   "service": "Peacock",
+   "type": "movie",
+   "title": "Stillwater",
+   "note": "Matt Damon thriller, new to Peacock"
+  },
+  {
+   "date": "2026-12-31",
+   "service": "Netflix",
+   "type": "series",
+   "title": "The Wayans Bros.",
+   "note": "Seasons 1–5, classic sitcom new to Netflix"
+  },
+  {
+   "date": "2027-01-01",
+   "service": "Netflix",
+   "type": "series",
+   "title": "Mark Rober's Schooled!",
+   "note": "New series, four-episode premiere"
+  },
+  {
+   "date": "2027-01-01",
+   "service": "Netflix",
+   "type": "series",
+   "title": "The Twin",
+   "note": "New series, all six episodes"
+  },
+  {
+   "date": "2027-01-01",
+   "service": "Netflix",
+   "type": "movie",
+   "title": "Knives Out",
+   "note": "Rian Johnson whodunit, new to Netflix"
+  },
+  {
+   "date": "2027-01-01",
+   "service": "Netflix",
+   "type": "movie",
+   "title": "Blade Runner 2049",
+   "note": "Denis Villeneuve sci-fi, new to Netflix"
+  },
+  {
+   "date": "2027-01-01",
+   "service": "Netflix",
+   "type": "movie",
+   "title": "Schindler's List",
+   "note": "Spielberg classic, new to Netflix"
+  },
+  {
+   "date": "2027-01-01",
+   "service": "Netflix",
+   "type": "series",
+   "title": "How to Lose It All",
+   "note": "New limited series"
+  },
+  {
+   "date": "2027-01-01",
+   "service": "Netflix",
+   "type": "series",
+   "title": "Old Dog, New Tricks",
+   "note": "Season 2"
+  },
+  {
+   "date": "2027-01-01",
+   "service": "Netflix",
+   "type": "movie",
+   "title": "Seven",
+   "note": "Fincher thriller, new to Netflix"
+  },
+  {
+   "date": "2027-01-01",
+   "service": "Netflix",
+   "type": "movie",
+   "title": "Kingsman: The Secret Service",
+   "note": "Spy action, plus both sequels, new to Netflix"
+  },
+  {
+   "date": "2027-01-01",
+   "service": "Netflix",
+   "type": "movie",
+   "title": "Men in Black",
+   "note": "Sci-fi comedy, plus the sequels, new to Netflix"
+  },
+  {
+   "date": "2027-01-01",
+   "service": "Netflix",
+   "type": "movie",
+   "title": "Atomic Blonde",
+   "note": "Charlize Theron spy thriller, new to Netflix"
+  },
+  {
+   "date": "2027-01-01",
+   "service": "Hulu",
+   "type": "movie",
+   "title": "John Wick",
+   "note": "All four John Wick films, new to Hulu"
+  },
+  {
+   "date": "2027-01-01",
+   "service": "Hulu",
+   "type": "movie",
+   "title": "Twilight",
+   "note": "Full Twilight Saga, new to Hulu"
+  },
+  {
+   "date": "2027-01-01",
+   "service": "Netflix",
+   "type": "movie",
+   "title": "The Game",
+   "note": "Fincher thriller with Michael Douglas, new to Netflix"
+  },
+  {
+   "date": "2027-01-01",
+   "service": "Netflix",
+   "type": "movie",
+   "title": "Sully",
+   "note": "Clint Eastwood drama with Tom Hanks, new to Netflix"
+  },
+  {
+   "date": "2027-01-01",
+   "service": "Netflix",
+   "type": "movie",
+   "title": "Frankenstein: The Reborn Cut",
+   "note": "New cut of Guillermo del Toro's Frankenstein"
+  },
+  {
+   "date": "2027-01-01",
+   "service": "Netflix",
+   "type": "series",
+   "title": "From NEET to Peak",
+   "note": "New series, Season 1"
+  },
+  {
+   "date": "2027-01-02",
+   "service": "Hulu",
+   "type": "movie",
+   "title": "The Brutalist",
+   "note": "Adrien Brody epic, new to Hulu"
+  },
+  {
+   "date": "2027-01-04",
+   "service": "Netflix",
+   "type": "series",
+   "title": "The Countess of Monte Cristo",
+   "note": "New limited series"
   }
  ]
 }
