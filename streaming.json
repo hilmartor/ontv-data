@@ -1,62 +1,6 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "items": [
-  {
-   "date": "2026-12-15",
-   "service": "Netflix",
-   "type": "series",
-   "title": "My Next Guest Needs No Introduction With David Letterman",
-   "note": "Season 7"
-  },
-  {
-   "date": "2026-12-15",
-   "service": "Hulu",
-   "type": "series",
-   "title": "Upload",
-   "note": "Season 4"
-  },
-  {
-   "date": "2026-12-15",
-   "service": "HBO Max",
-   "type": "series",
-   "title": "90 Day Florida",
-   "note": "New reality series"
-  },
-  {
-   "date": "2026-12-15",
-   "service": "Paramount+",
-   "type": "movie",
-   "title": "True to the Game: Quadir's Redemption",
-   "note": "Manny Halley drama"
-  },
-  {
-   "date": "2026-12-15",
-   "service": "Paramount+",
-   "type": "doc",
-   "title": "Dangerous Game: The Legacy Murders",
-   "note": "True crime"
-  },
-  {
-   "date": "2026-12-15",
-   "service": "Hulu",
-   "type": "series",
-   "title": "Only Murders in the Building",
-   "note": "Season 6 (set in London), new episodes"
-  },
-  {
-   "date": "2026-12-15",
-   "service": "Netflix",
-   "type": "movie",
-   "title": "The Champs",
-   "note": "Netflix original film"
-  },
-  {
-   "date": "2026-12-15",
-   "service": "Netflix",
-   "type": "series",
-   "title": "Sunshine Girls",
-   "note": "New series, Season 1"
-  },
   {
    "date": "2026-12-16",
    "service": "Netflix",
@@ -289,13 +233,6 @@
    "note": "Season 5"
   },
   {
-   "date": "2026-12-20",
-   "service": "Netflix",
-   "type": "series",
-   "title": "The Åre Murders",
-   "note": "Season 2"
-  },
-  {
    "date": "2026-12-21",
    "service": "Netflix",
    "type": "doc",
@@ -422,6 +359,13 @@
    "note": "Season 2, new episode"
   },
   {
+   "date": "2026-12-23",
+   "service": "Disney+",
+   "type": "series",
+   "title": "Disney Twisted-Wonderland: The Animation",
+   "note": "New episode: Savanaclaw arc"
+  },
+  {
    "date": "2026-12-24",
    "service": "Netflix",
    "type": "series",
@@ -525,6 +469,13 @@
    "type": "movie",
    "title": "Forbidden Fruits",
    "note": "Streaming debut"
+  },
+  {
+   "date": "2026-12-27",
+   "service": "Netflix",
+   "type": "series",
+   "title": "The Åre Murders",
+   "note": "Season 2"
   },
   {
    "date": "2026-12-27",
@@ -765,6 +716,13 @@
    "note": "New series, Season 1"
   },
   {
+   "date": "2027-01-01",
+   "service": "Netflix",
+   "type": "series",
+   "title": "Too Hot to Handle: Italy",
+   "note": "Season 2, reality dating"
+  },
+  {
    "date": "2027-01-02",
    "service": "Hulu",
    "type": "movie",
@@ -772,11 +730,102 @@
    "note": "Adrien Brody epic, new to Hulu"
   },
   {
+   "date": "2027-01-02",
+   "service": "Netflix",
+   "type": "movie",
+   "title": "Puella Magi Madoka Magica the Movie",
+   "note": "Beginnings, Eternal and Rebellion anime films"
+  },
+  {
    "date": "2027-01-04",
    "service": "Netflix",
    "type": "series",
    "title": "The Countess of Monte Cristo",
    "note": "New limited series"
+  },
+  {
+   "date": "2027-01-04",
+   "service": "Netflix",
+   "type": "movie",
+   "title": "In Time",
+   "note": "Justin Timberlake sci-fi thriller, new to Netflix"
+  },
+  {
+   "date": "2027-01-05",
+   "service": "Netflix",
+   "type": "doc",
+   "title": "The Proof Is Out There",
+   "note": "Season 2, mystery docuseries"
+  },
+  {
+   "date": "2027-01-05",
+   "service": "Hulu",
+   "type": "series",
+   "title": "Only Murders in the Building",
+   "note": "Season 6, new episode"
+  },
+  {
+   "date": "2027-01-06",
+   "service": "Netflix",
+   "type": "movie",
+   "title": "Faceless",
+   "note": "Netflix original film"
+  },
+  {
+   "date": "2027-01-06",
+   "service": "Netflix",
+   "type": "doc",
+   "title": "The Body at the Mansion",
+   "note": "Limited docuseries"
+  },
+  {
+   "date": "2027-01-06",
+   "service": "Netflix",
+   "type": "series",
+   "title": "Tainted",
+   "note": "New limited series"
+  },
+  {
+   "date": "2027-01-06",
+   "service": "Netflix",
+   "type": "series",
+   "title": "Everybody Needs a Getaway Car",
+   "note": "New series, Season 1"
+  },
+  {
+   "date": "2027-01-06",
+   "service": "Netflix",
+   "type": "series",
+   "title": "Just the Two of Us",
+   "note": "New series, Season 1"
+  },
+  {
+   "date": "2027-01-06",
+   "service": "Netflix",
+   "type": "series",
+   "title": "Bride of the Barrier Master",
+   "note": "New anime series"
+  },
+  {
+   "date": "2027-01-06",
+   "service": "Netflix",
+   "type": "movie",
+   "title": "Look Who's Talking",
+   "note": "1989 comedy, new to Netflix"
+  },
+  {
+   "date": "2027-01-06",
+   "service": "Apple TV",
+   "type": "series",
+   "title": "The Wanted Man",
+   "note": "New crime thriller, two-episode premiere"
+  },
+  {
+   "date": "2027-01-06",
+   "service": "Disney+",
+   "type": "series",
+   "title": "The War Between the Land and the Sea",
+   "note": "Doctor Who spinoff, all episodes"
   }
  ]
 }
