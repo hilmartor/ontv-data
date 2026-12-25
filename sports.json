@@ -1,24 +1,6 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-25",
  "matches": [
-  {
-   "ko": "2026-12-23T12:30:00Z",
-   "title": "World Darts Championship\nNiko Springer v Ryuta Arihara\nRyan Joyce v Nitin Kumar\nRaymond Smith v Alan Soutar\nLuke Woodhouse v Man Lok Leung",
-   "comp": "DARTS",
-   "tv": "Sky Sports",
-   "ch": "Sky Sports Darts",
-   "is": "Viaplay",
-   "note": "Afternoon session · Round 2"
-  },
-  {
-   "ko": "2026-12-23T19:00:00Z",
-   "title": "World Darts Championship\nWessel Nijman v Max Hopp\nRyan Searle v Cam Crabtree\nMichael van Gerwen v Keane Barry\nDamon Heta v Dave Chisnall",
-   "comp": "DARTS",
-   "tv": "Sky Sports",
-   "ch": "Sky Sports Darts",
-   "is": "Viaplay",
-   "note": "Evening session · Round 2"
-  },
   {
    "ko": "2026-12-26T12:30:00Z",
    "home": "Aston Villa",
@@ -131,6 +113,16 @@
    "note": "Evening session · Round 3"
   },
   {
+   "ko": "2026-12-27T21:25:00Z",
+   "home": "Kansas City Chiefs",
+   "away": "SF 49ers",
+   "comp": "NFL",
+   "tv": "Sky Sports",
+   "ch": "Sky Sports NFL",
+   "is": "Sýn Sport 2",
+   "note": "Week 16 · US: CBS · UK also Channel 5 (free)"
+  },
+  {
    "ko": "2026-12-28T12:30:00Z",
    "title": "World Darts Championship",
    "comp": "DARTS",
@@ -173,7 +165,7 @@
    "tv": "Sky Sports",
    "is": "Sýn Sport",
    "comp": "PL",
-   "ch": "Sky Sports Ultra HDR"
+   "ch": "Sky Sports+"
   },
   {
    "ko": "2026-12-29T19:30:00Z",
@@ -235,7 +227,7 @@
    "away": "Arsenal",
    "comp": "PL",
    "tv": "Sky Sports",
-   "ch": "Sky Sports Main Event",
+   "ch": "Sky Sports Football",
    "is": "Sýn Sport"
   },
   {
@@ -244,7 +236,7 @@
    "away": "Sunderland",
    "comp": "PL",
    "tv": "Sky Sports",
-   "ch": "Sky Sports Premier League",
+   "ch": "Sky Sports Main Event",
    "is": "Sýn Sport"
   },
   {
@@ -253,7 +245,7 @@
    "away": "Nottm Forest",
    "comp": "PL",
    "tv": "Sky Sports",
-   "ch": "Sky Sports Cricket",
+   "ch": "Sky Sports+",
    "is": "Sýn Sport"
   },
   {
@@ -262,7 +254,7 @@
    "away": "Liverpool",
    "comp": "PL",
    "tv": "Sky Sports",
-   "ch": "Sky Sports Football",
+   "ch": "Sky Sports Premier League",
    "is": "Sýn Sport"
   },
   {
@@ -271,7 +263,7 @@
    "away": "Chelsea",
    "comp": "PL",
    "tv": "Sky Sports",
-   "ch": "Sky Sports+",
+   "ch": "Sky Sports Cricket",
    "is": "Sýn Sport"
   },
   {
@@ -396,6 +388,16 @@
    "note": "Final"
   },
   {
+   "ko": "2027-01-03T21:25:00Z",
+   "home": "SF 49ers",
+   "away": "Philadelphia Eagles",
+   "comp": "NFL",
+   "tv": "NFL Game Pass",
+   "ch": "NFL Game Pass (DAZN)",
+   "is": "",
+   "note": "Week 17 · US: FOX"
+  },
+  {
    "ko": "2027-01-05T19:30:00Z",
    "home": "Arsenal",
    "away": "Brentford",
@@ -475,11 +477,31 @@
    "tv": "Sky Sports",
    "ch": "Sky Sports Premier League",
    "is": "Sýn Sport"
+  },
+  {
+   "ko": "2027-01-07T20:00:00Z",
+   "home": "Man Utd",
+   "away": "Newcastle",
+   "comp": "PL",
+   "tv": "Sky Sports",
+   "ch": "Sky Sports Main Event",
+   "is": "Sýn Sport"
+  },
+  {
+   "ko": "2027-01-08T19:45:00Z",
+   "home": "Bradford",
+   "away": "Arsenal",
+   "comp": "FAC",
+   "tv": "TNT Sports",
+   "ch": "TNT Sports 1",
+   "is": "",
+   "note": "FA Cup third round"
   }
  ],
  "kr": [],
  "later": [
-  "FA Cup third round: 8–11 January (Bradford v Arsenal, Fri 8 Jan 19:45, TNT Sports 1; Nottm Forest v Liverpool, Sat 9 Jan 17:15, BBC One; Exeter v Man City, Sat 9 Jan 20:00, TNT Sports 1; Mansfield v Tottenham, Sun 10 Jan 13:30, BBC One; Chelsea v Man Utd, Sun 10 Jan 16:30, TNT Sports 1)",
+  "NFL Week 18: Arizona Cardinals v SF 49ers, 9–10 January (day, time and channel to be confirmed)",
+  "FA Cup third round: 9–11 January (Nottm Forest v Liverpool, Sat 9 Jan 17:15, BBC One; Exeter v Man City, Sat 9 Jan 20:00, TNT Sports 1; Mansfield v Tottenham, Sun 10 Jan 13:30, BBC One; Chelsea v Man Utd, Sun 10 Jan 16:30, TNT Sports 1; Blackburn v Newcastle, Mon 11 Jan 19:30, TNT Sports 1)",
   "Champions League matchday 7: 19–20 January (Aston Villa v Dortmund and Inter v Liverpool Tue 19 Jan; Man Utd v Bayern, Lens v Man City and Betis v Arsenal Wed 20 Jan)",
   "Champions League matchday 8: 27 January"
  ]
